@@ -3,44 +3,60 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ROI DU CAOUTCHOUC</title>
+<title>ROI DU CAOUTCHOUC - Abidjan</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f5f5f5}
-header{background:#0b3d1a;color:#fff;padding:22px 15px;text-align:center;position:sticky;top:0;z-index:10}
-header h1{font-size:26px}
-header h1 span{color:#ffcc00}
-header p{font-size:13px;margin-top:6px;color:#d8ffd8}
-.banner{background:#ffcc00;text-align:center;padding:12px;font-weight:bold;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:12px;max-width:900px;margin:auto}
-.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.1);text-align:center;padding-bottom:12px}
-.card img{width:100%;height:220px;object-fit:cover;display:block}
-.card h3{font-size:15px;margin:8px 5px 5px}
-.card p{font-size:12px;color:#666;padding:0 8px;margin-bottom:8px}
-.price{font-weight:bold;font-size:15px;margin-bottom:10px}
-.btn{display:block;margin:0 10px;background:#25D366;color:#fff;text-decoration:none;padding:10px;border-radius:8px;font-weight:bold;font-size:14px}
-footer{text-align:center;padding:20px;color:#888;font-size:13px;line-height:1.6}
-.float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none}
+body{background:#fffbe6}
+header{background:#111;color:#FFD700;text-align:center;padding:20px 10px;position:sticky;top:0;z-index:100}
+header h1{font-size:28px}
+header p{color:white;font-size:14px;margin-top:5px}
+.hero{background:#FFD700;text-align:center;padding:20px 10px}
+.hero h2{font-size:22px}
+.btn-wa{display:inline-block;background:#25D366;color:white;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.1);text-align:center;padding-bottom:12px}
+.card img{width:100%;height:180px;object-fit:cover;cursor:zoom-in}
+.card h3{font-size:16px;margin:8px 0 3px}
+.card p{font-size:13px;color:#555}
+.price{color:#e67e00;font-weight:bold;font-size:16px;margin:5px 0}
+.order{display:inline-block;background:#25D366;color:white;padding:9px 18px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:14px}
+footer{background:#111;color:white;text-align:center;padding:20px;font-size:14px}
+#zoomBox{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.92);z-index:9999;justify-content:center;align-items:center}
+#zoomBox img{max-width:95%;max-height:88%;border-radius:12px;border:3px solid white}
+#zoomClose{position:absolute;top:15px;right:22px;color:white;font-size:45px;font-weight:bold}
+#zoomText{position:absolute;bottom:20px;color:white;background:#25D366;padding:10px 18px;border-radius:25px;font-weight:bold}
 </style>
 </head>
 <body>
-<header><h1>👑 ROI DU <span>CAOUTCHOUC</span></h1><p>Chaises • Tables • Bidons • Pots - Tout en Polyéthylène</p></header>
-<div class="banner">🔥 STOCK DISPONIBLE - COMMANDE SUR WHATSAPP 🔥</div>
+<header><h1>👑 ROI DU CAOUTCHOUC 👑</h1><p>Chaises - Tables - Bidons - Pots | Abidjan</p></header>
+<div class="hero"><h2>Stock Disponible à Abidjan !</h2><p>Touchez une photo pour zoomer 🔍</p><a class="btn-wa" href="https://wa.me/2250161177407?text=Bonjour%20ROI%20DU%20CAOUTCHOUC%2C%20je%20veux%20commander">📱 Commander sur WhatsApp</a></div>
 <div class="grid">
-<div class="card"><img src="lot1.webp"><h3>Modèle 1 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%201">Commander</a></div>
-<div class="card"><img src="lot2.webp"><h3>Modèle 2 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%202">Commander</a></div>
-<div class="card"><img src="lot3.jpg"><h3>Modèle 3 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%203">Commander</a></div>
-<div class="card"><img src="lot4.jpg"><h3>Modèle 4 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%204">Commander</a></div>
-<div class="card"><img src="lot5.jpg"><h3>Modèle 5 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%205">Commander</a></div>
-<div class="card"><img src="lot6.jpg"><h3>Modèle 6 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%206">Commander</a></div>
-<div class="card"><img src="lot7.jpg"><h3>Modèle 7 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%207">Commander</a></div>
-<div class="card"><img src="lot8.jpg"><h3>Modèle 8 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%208">Commander</a></div>
-<div class="card"><img src="lot9.jpg"><h3>Modèle 9 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%209">Commander</a></div>
-<div class="card"><img src="lot10.jpg"><h3>Modèle 10 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%2010">Commander</a></div>
-<div class="card"><img src="lot11.jpg"><h3>Modèle 11 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%2011">Commander</a></div>
-<div class="card"><img src="lot12.jpg"><h3>Modèle 12 - Chaises Polyéthylène</h3><p>Solide, confortable, plusieurs couleurs</p><div class="price">Prix sur WhatsApp</div><a class="btn" href="https://wa.me/2250161177407?text=Bonjour%20je%20veux%20le%20Modele%2012">Commander</a></div>
+<div class="card"><img src="lot1.webp"><h3>Lot 1</h3><p>Chaises - Solide</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%201">Commander</a></div>
+<div class="card"><img src="lot2.jpg"><h3>Lot 2</h3><p>Chaises - Solide</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%202">Commander</a></div>
+<div class="card"><img src="lot3.jpg"><h3>Lot 3</h3><p>Chaises - Solide</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%203">Commander</a></div>
+<div class="card"><img src="lot4.jpg"><h3>Lot 4</h3><p>Chaises - Solide</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%204">Commander</a></div>
+<div class="card"><img src="lot5.jpg"><h3>Lot 5</h3><p>Tables - Résistante</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%205">Commander</a></div>
+<div class="card"><img src="lot6.jpg"><h3>Lot 6</h3><p>Tables - Résistante</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%206">Commander</a></div>
+<div class="card"><img src="lot7.jpg"><h3>Lot 7</h3><p>Bidons - Durable</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%207">Commander</a></div>
+<div class="card"><img src="lot8.jpg"><h3>Lot 8</h3><p>Bidons - Durable</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%208">Commander</a></div>
+<div class="card"><img src="lot9.jpg"><h3>Lot 9</h3><p>Pots - Durable</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%209">Commander</a></div>
+<div class="card"><img src="lot10.jpg"><h3>Lot 10</h3><p>Pots - Durable</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%2010">Commander</a></div>
+<div class="card"><img src="lot11.jpg"><h3>Lot 11</h3><p>Ensemble</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%2011">Commander</a></div>
+<div class="card"><img src="lot12.jpg"><h3>Lot 12</h3><p>Ensemble</p><div class="price">Prix sur WhatsApp</div><a class="order" href="https://wa.me/2250161177407?text=Bonjour%2C%20je%20veux%20le%20Lot%2012">Commander</a></div>
 </div>
-<footer><b>ROI DU CAOUTCHOUC</b><br>Abidjan, Côte d'Ivoire<br>WhatsApp : 01 61 17 74 07<br>© 2026</footer>
-<a class="float" href="https://wa.me/2250161177407">💬</a>
+<footer>👑 ROI DU CAOUTCHOUC - Abidjan<br>WhatsApp : 01 61 17 74 07<br>Livraison partout à Abidjan</footer>
+<div id="zoomBox" onclick="this.style.display='none'"><span id="zoomClose">×</span><img id="zoomImg" src=""><div id="zoomText">Commander sur WhatsApp</div></div>
+<script>
+document.querySelectorAll('.card img').forEach(function(photo){
+photo.onclick=function(){
+document.getElementById('zoomImg').src=this.src;
+document.getElementById('zoomBox').style.display='flex';
+}
+});
+document.getElementById('zoomText').onclick=function(e){
+e.stopPropagation();
+window.open('https://wa.me/2250161177407?text=Bonjour%20ROI%20DU%20CAOUTCHOUC%2C%20je%20veux%20commander%20ce%20mod%C3%A8le','_blank');
+}
+</script>
 </body>
 </html>
